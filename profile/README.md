@@ -29,6 +29,6 @@ Sign in with Google or email on Android 11 or newer. One player opens a room and
 
 ## Project
 
-Built for Mobile Programming with Java on Android and an Express API backed by TypeScript, Prisma, and PostgreSQL.
+Built for Mobile Programming with Java on Android and an Express + Socket.IO API backed by TypeScript, Prisma, and PostgreSQL.
 
-Team members can access the private [Android app](https://github.com/CamiYoca/CamiYoca-FE), [APK releases](https://github.com/CamiYoca/CamiYoca-FE/releases), and [backend](https://github.com/CamiYoca/CamiYoca-BE).
+Explore the [Android app](https://github.com/CamiYoca/CamiYoca-FE), [APK releases](https://github.com/CamiYoca/CamiYoca-FE/releases), and [backend](https://github.com/CamiYoca/CamiYoca-BE).
