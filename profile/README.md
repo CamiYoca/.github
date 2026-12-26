@@ -23,9 +23,9 @@ Pick a spot to play, set the edge of the arena, and draw roles. Runners get a 60
 | Blackout | Hunt without Radar. |
 | Impostor | Five crew members race to complete 25 tasks while one Impostor tries to blend in. Report a tag and vote on who to eject. |
 
-## Android demo
+## On Android
 
-The current build runs on one phone. Try a chase with simulated players or practice all ten minigames from the Impostor lobby. Live GPS and matches across phones are still in development.
+Sign in with Google or email on Android 11 or newer. One player opens a room and shares a four-letter code or QR code. Join on your own phone, enable precise location, and keep the game open throughout the round. Choose a clear space away from traffic.
 
 ## Project
 
